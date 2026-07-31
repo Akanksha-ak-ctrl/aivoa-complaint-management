@@ -1,0 +1,18 @@
+# Optional: spins up PostgreSQL for the assignment's mandated database.
+# Point the backend's DATABASE_URL at this instance:
+#   DATABASE_URL=postgresql+psycopg2://complaint:complaint@localhost:5432/complaints
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: complaints_db
+    environment:
+      POSTGRES_USER: complaint
+      POSTGRES_PASSWORD: complaint
+      POSTGRES_DB: complaints
+    ports:
+      - "5432:5432"
+    volumes:
+      - complaints_pgdata:/var/lib/postgresql/data
+
+volumes:
+  complaints_pgdata:

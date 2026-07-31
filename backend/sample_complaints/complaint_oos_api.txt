@@ -1,0 +1,26 @@
+FORMAL QUALITY COMPLAINT — API CUSTOMER
+
+From: Quality Assurance, Zenith Formulations Pvt. Ltd.
+To: Acme Pharma (API Division)
+Date: 24 July 2026
+Source: Email
+
+Product: Paracetamol (Acetaminophen) API — USP grade
+Batch/Lot Number: PCM-API-2506-089
+Manufacturing Date: June 2026
+Retest Date: June 2028
+Quantity Affected: 25 kg drum (1 of 4 received)
+
+Complaint:
+Upon incoming quality control testing of the above API batch, the assay result
+was found to be Out of Specification (OOS). Our result showed 97.2% against the
+specification limit of 98.0%–102.0%. Additionally, a single unknown impurity
+exceeded the 0.10% identification threshold on HPLC.
+
+We have placed the entire consignment on hold pending your investigation. Please
+provide the batch Certificate of Analysis, and initiate a formal investigation
+into the OOS result. Kindly confirm the corrective action timeline.
+
+Regards,
+Sunil Rao
+Head — Quality Assurance, Zenith Formulations

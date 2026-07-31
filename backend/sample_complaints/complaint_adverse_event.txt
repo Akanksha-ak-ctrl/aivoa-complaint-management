@@ -1,0 +1,25 @@
+CUSTOMER COMPLAINT INTAKE — PHONE CALL LOG
+
+Source: Phone Call
+Received by: Customer Care, Acme Pharma
+Complaint Date: 18 July 2026
+
+Caller: Mr. Rajesh Kumar (patient's son)
+Product: Metformin Hydrochloride Prolonged Release Tablets
+Strength: 1000 mg
+Batch No: MET-PR-2312-045
+Mfg Date: Dec 2024
+Expiry: Nov 2026
+Quantity: 1 strip of 15 tablets
+
+Description of complaint:
+Caller reports that his elderly mother took the above medication and within a
+few hours developed a severe skin rash, nausea and dizziness, and had to be
+taken to the emergency room. The treating physician suspects a possible
+reaction to the medication. The caller states the tablets looked slightly
+discolored (light brown spots) compared to previous refills.
+
+Patient is currently stable and under observation at the hospital. The family
+is requesting an urgent investigation.
+
+Notes: Possible adverse event. Escalate to Pharmacovigilance.
